@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "generator": "overpass-api",
   "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-  "timestamp": "2026-05-27T23:41:05Z",
+  "timestamp": "2026-12-01T18:02:56Z",
   "features": [
     {
       "type": "Feature",
@@ -248,7 +248,10 @@
       "type": "Feature",
       "properties": {
         "@id": "node/3684668643",
+        "bench": "yes",
+        "bin": "yes",
         "bus": "yes",
+        "check_date:shelter": "2026-07-07",
         "highway": "bus_stop",
         "public_transport": "platform",
         "shelter": "yes"
@@ -266,7 +269,10 @@
       "type": "Feature",
       "properties": {
         "@id": "node/3684668644",
-        "highway": "bus_stop"
+        "bench": "yes",
+        "bin": "yes",
+        "highway": "bus_stop",
+        "shelter": "yes"
       },
       "geometry": {
         "type": "Point",
@@ -540,8 +546,10 @@
       "properties": {
         "@id": "node/4403908089",
         "addr:street": "Bulevardul Unirii",
+        "bench": "yes",
         "highway": "bus_stop",
-        "name": "Bulevardul Unirii"
+        "name": "Bulevardul Unirii",
+        "shelter": "yes"
       },
       "geometry": {
         "type": "Point",
@@ -821,8 +829,13 @@
       "type": "Feature",
       "properties": {
         "@id": "node/4734890911",
+        "bench": "yes",
+        "bus": "yes",
         "highway": "bus_stop",
-        "wheelchair": "limited"
+        "name": "Carrefour C",
+        "operator": "Transbus Buzau",
+        "public_transport": "platform",
+        "shelter": "yes"
       },
       "geometry": {
         "type": "Point",
@@ -1327,6 +1340,7 @@
       "type": "Feature",
       "properties": {
         "@id": "node/8412886189",
+        "bench": "yes",
         "bus": "yes",
         "bus_number": "24",
         "highway": "bus_stop",
@@ -1437,6 +1451,8 @@
       "type": "Feature",
       "properties": {
         "@id": "node/8412886195",
+        "bench": "yes",
+        "bin": "yes",
         "bus": "yes",
         "highway": "bus_stop",
         "network": "TransBus",
@@ -3067,9 +3083,11 @@
       "type": "Feature",
       "properties": {
         "@id": "node/11569303130",
+        "bench": "no",
         "bus": "yes",
         "highway": "bus_stop",
-        "public_transport": "platform"
+        "public_transport": "platform",
+        "shelter": "no"
       },
       "geometry": {
         "type": "Point",
@@ -3342,7 +3360,8 @@
         "name": "Comet 2",
         "operator": "Trans Bus",
         "public_transport": "platform",
-        "ref": "4, 6B, 23, 24, 25, 25B, 26, 27, 114, 115B"
+        "ref": "4, 6B, 23, 24, 25, 25B, 26, 27, 114, 115B",
+        "shelter": "yes"
       },
       "geometry": {
         "type": "Point",
@@ -3362,7 +3381,8 @@
         "name": "Comet 1",
         "operator": "Trans Bus",
         "public_transport": "platform",
-        "ref": "4, 6B, 23, 24, 25, 25B, 26, 27, 114, 115B"
+        "ref": "4, 6B, 23, 24, 25, 25B, 26, 27, 114, 115B",
+        "shelter": "yes"
       },
       "geometry": {
         "type": "Point",
@@ -4270,9 +4290,11 @@
       "type": "Feature",
       "properties": {
         "@id": "node/13885439118",
+        "bench": "yes",
         "bus": "yes",
         "highway": "bus_stop",
         "name": "Bălăceanu Cap traseu",
+        "operator": "DST",
         "public_transport": "platform"
       },
       "geometry": {
@@ -5236,6 +5258,85 @@
         ]
       },
       "id": "node/13889830658"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14022024947",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Carrefour B",
+        "operator": "Transbus Buzau",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8182818,
+          45.1618229
+        ]
+      },
+      "id": "node/14022024947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14022024948",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Carrefour A",
+        "operator": "Transbus Buzau",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8172152,
+          45.1642769
+        ]
+      },
+      "id": "node/14022024948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14022024949",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Diego",
+        "operator": "Transbus Buzau",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8169791,
+          45.164105
+        ]
+      },
+      "id": "node/14022024949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/14318632235",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "stop_position"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.045498,
+          45.0631244
+        ]
+      },
+      "id": "node/14318632235"
     },
     {
       "type": "Feature",
@@ -6686,6 +6787,7 @@
         "bus": "yes",
         "oneway": "yes",
         "public_transport": "platform",
+        "shelter": "yes",
         "surface": "asphalt"
       },
       "geometry": {

@@ -1523,8 +1523,8 @@
     "route": "007"
   },
   "Spătaru Școală": {
-    "lat": 45.09230556144071,
-    "lon": 26.77879229777986,
+    "lat": 45.09231134472928,
+    "lon": 26.778795651283996,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Drăgaică",
@@ -1533,8 +1533,8 @@
     "route": "007"
   },
   "Spătaru Gomoiești Ramificație": {
-    "lat": 45.08728129328798,
-    "lon": 26.77699499808449,
+    "lat": 45.0872782735683,
+    "lon": 26.77699428237171,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Drăgaică",
@@ -1603,8 +1603,8 @@
     "route": "011"
   },
   "Amaru": {
-    "lat": 44.9303613887032,
-    "lon": 26.593198619469113,
+    "lat": 44.93036115673163,
+    "lon": 26.593198900704746,
     "source": "osrm_interpolated",
     "anchors": [
       "Câmpeni",
@@ -1613,8 +1613,8 @@
     "route": "011"
   },
   "Scorţeanca": {
-    "lat": 44.93868296001267,
-    "lon": 26.577243042497063,
+    "lat": 44.93868281294134,
+    "lon": 26.577243178499305,
     "source": "osrm_interpolated",
     "anchors": [
       "Câmpeni",
@@ -1683,8 +1683,8 @@
     "route": "015"
   },
   "Bîlhacu": {
-    "lat": 45.13384114081172,
-    "lon": 26.857597672157198,
+    "lat": 45.13384119693751,
+    "lon": 26.85759759026988,
     "source": "osrm_interpolated",
     "anchors": [
       "Cilibia",
@@ -1693,8 +1693,8 @@
     "route": "017"
   },
   "CA Rosetti": {
-    "lat": 45.27863752851449,
-    "lon": 26.629267729872417,
+    "lat": 45.27863760464877,
+    "lon": 26.629267873562476,
     "source": "osrm_interpolated",
     "anchors": [
       "Cilibia",
@@ -1703,8 +1703,8 @@
     "route": "017"
   },
   "Vizireni*": {
-    "lat": 45.23976270850775,
-    "lon": 26.712934301641482,
+    "lat": 45.23976255277073,
+    "lon": 26.712934373606064,
     "source": "osrm_interpolated",
     "anchors": [
       "Cilibia",
@@ -1713,8 +1713,8 @@
     "route": "017"
   },
   "Bălteni": {
-    "lat": 45.23382959090581,
-    "lon": 26.484746136456092,
+    "lat": 45.23382958757849,
+    "lon": 26.484746230286483,
     "source": "osrm_interpolated",
     "anchors": [
       "Cilibia",
@@ -1723,8 +1723,8 @@
     "route": "017"
   },
   "Caragele 2 DJ 214 A": {
-    "lat": 44.979671122006444,
-    "lon": 27.04508207128558,
+    "lat": 44.97960348763233,
+    "lon": 27.045385350510863,
     "source": "osrm_interpolated",
     "anchors": [
       "Cilibia gară",
@@ -1733,8 +1733,8 @@
     "route": "018"
   },
   "Caragele 1 DJ 203 I": {
-    "lat": 44.98156930951882,
-    "lon": 27.035208867094074,
+    "lat": 44.98175525704333,
+    "lon": 27.035329014052902,
     "source": "osrm_interpolated",
     "anchors": [
       "Pogoanele Electrica",
@@ -1743,8 +1743,8 @@
     "route": "019"
   },
   "Luncaşi": {
-    "lat": 45.28357375816721,
-    "lon": 26.87752085888951,
+    "lat": 45.28357375867547,
+    "lon": 26.87752085923024,
     "source": "osrm_interpolated",
     "anchors": [
       "Sudiţi Aliceni",
@@ -1823,8 +1823,8 @@
     "route": "026"
   },
   "Mărăcineni ramificaţie": {
-    "lat": 45.17966045406823,
-    "lon": 26.817318089635826,
+    "lat": 45.17967361171724,
+    "lon": 26.817318731071218,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Autogara XXL",
@@ -1833,8 +1833,8 @@
     "route": "027"
   },
   "Potocenii de Jos": {
-    "lat": 45.194655408555164,
-    "lon": 26.77955298952828,
+    "lat": 45.19464827897453,
+    "lon": 26.77954720090124,
     "source": "osrm_interpolated",
     "anchors": [
       "Căpăţîneşti",
@@ -1843,8 +1843,8 @@
     "route": "027"
   },
   "Potocenii de Sus": {
-    "lat": 45.203017186923184,
-    "lon": 26.767915778877136,
+    "lat": 45.203017152794295,
+    "lon": 26.76791581987879,
     "source": "osrm_interpolated",
     "anchors": [
       "Căpăţîneşti",
@@ -1853,8 +1853,8 @@
     "route": "027"
   },
   "Măteşti pod": {
-    "lat": 45.20887157053639,
-    "lon": 26.760635897942937,
+    "lat": 45.20887155673758,
+    "lon": 26.760635916123125,
     "source": "osrm_interpolated",
     "anchors": [
       "Căpăţîneşti",
@@ -1923,8 +1923,8 @@
     "route": "027"
   },
   "Vintilă Vodă spital": {
-    "lat": 45.458410825489935,
-    "lon": 26.74164297508643,
+    "lat": 45.458420188709354,
+    "lon": 26.741634594882175,
     "source": "osrm_interpolated",
     "anchors": [
       "Niculeşti",
@@ -1933,8 +1933,8 @@
     "route": "028"
   },
   "Vintilă Vodă ramificaţie": {
-    "lat": 45.463574405074276,
-    "lon": 26.745061599379344,
+    "lat": 45.46356932518893,
+    "lon": 26.745058647897064,
     "source": "osrm_interpolated",
     "anchors": [
       "Niculeşti",
@@ -1983,8 +1983,8 @@
     "route": "029"
   },
   "Vintilă Vodă magazin COOP": {
-    "lat": 45.4651707711699,
-    "lon": 26.733920297184884,
+    "lat": 45.46517428958183,
+    "lon": 26.733913033770428,
     "source": "osrm_interpolated",
     "anchors": [
       "Vintilă Vodă ramificaţie",
@@ -1993,8 +1993,8 @@
     "route": "032"
   },
   "Vintilă Vodă ocol": {
-    "lat": 45.47132225705907,
-    "lon": 26.723184321818078,
+    "lat": 45.47132214884234,
+    "lon": 26.72318667012124,
     "source": "osrm_interpolated",
     "anchors": [
       "Vintilă Vodă ramificaţie",
@@ -2003,8 +2003,8 @@
     "route": "032"
   },
   "Bâsceni": {
-    "lat": 45.485267435828185,
-    "lon": 26.61922061232007,
+    "lat": 45.485267435847554,
+    "lon": 26.619220611742975,
     "source": "osrm_interpolated",
     "anchors": [
       "Grunji ramificaţie",
@@ -2063,8 +2063,8 @@
     "route": "038"
   },
   "Dealul Frumos": {
-    "lat": 45.37105870032716,
-    "lon": 26.665341819540075,
+    "lat": 45.37105899251255,
+    "lon": 26.66538446526901,
     "source": "osrm_interpolated",
     "anchors": [
       "Scorţoasa",
@@ -2073,8 +2073,8 @@
     "route": "038"
   },
   "Gura Văii Cruce": {
-    "lat": 45.37609143106691,
-    "lon": 26.666203518140286,
+    "lat": 45.376098499870984,
+    "lon": 26.66620165792869,
     "source": "osrm_interpolated",
     "anchors": [
       "Scorţoasa",
@@ -2083,8 +2083,8 @@
     "route": "038"
   },
   "Valea Verzii": {
-    "lat": 45.39355453723208,
-    "lon": 26.633835583253,
+    "lat": 45.3935545751662,
+    "lon": 26.633835645926755,
     "source": "osrm_interpolated",
     "anchors": [
       "Gura Văii",
@@ -2093,8 +2093,8 @@
     "route": "038"
   },
   "Chiliile Primărie": {
-    "lat": 45.44486800563826,
-    "lon": 26.59595106100691,
+    "lat": 45.44486805102693,
+    "lon": 26.59595557717926,
     "source": "osrm_interpolated",
     "anchors": [
       "Șuchea",
@@ -2103,8 +2103,8 @@
     "route": "038"
   },
   "Chiliile Școală": {
-    "lat": 45.447445955448394,
-    "lon": 26.60078950778342,
+    "lat": 45.44744835823663,
+    "lon": 26.600792940338046,
     "source": "osrm_interpolated",
     "anchors": [
       "Șuchea",
@@ -2113,8 +2113,8 @@
     "route": "038"
   },
   "Buzău Clubul poliţiştilor": {
-    "lat": 45.15994066322934,
-    "lon": 26.80859348325835,
+    "lat": 45.159943487258744,
+    "lon": 26.80859670477798,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Autogara XXL",
@@ -2123,8 +2123,8 @@
     "route": "042"
   },
   "Buzău Chimica": {
-    "lat": 45.160255841599565,
-    "lon": 26.800744042212347,
+    "lat": 45.16025522057855,
+    "lon": 26.80074713152876,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Autogara XXL",
@@ -2133,8 +2133,8 @@
     "route": "042"
   },
   "Buzău Presim": {
-    "lat": 45.1751824351357,
-    "lon": 26.771224904873584,
+    "lat": 45.17518247385998,
+    "lon": 26.77122481101849,
     "source": "osrm_interpolated",
     "anchors": [
       "Buzău Fabrica de bere",
@@ -2143,8 +2143,8 @@
     "route": "042"
   },
   "Cîndeşti (Biserică)": {
-    "lat": 45.175175875747364,
-    "lon": 26.824553689305798,
+    "lat": 45.17518691884432,
+    "lon": 26.824545295552685,
     "source": "osrm_interpolated",
     "anchors": [
       "Verneşti ( Troita)",
@@ -2153,8 +2153,8 @@
     "route": "042"
   },
   "Cîndeşti farmacie": {
-    "lat": 45.18118115480061,
-    "lon": 26.808537038227158,
+    "lat": 45.18118284893833,
+    "lon": 26.80852788058643,
     "source": "osrm_interpolated",
     "anchors": [
       "Verneşti ( Troita)",
@@ -2163,8 +2163,8 @@
     "route": "042"
   },
   "Ojasca spital": {
-    "lat": 45.27942296799195,
-    "lon": 26.644424740725196,
+    "lat": 45.27942296797432,
+    "lon": 26.644424740930216,
     "source": "osrm_interpolated",
     "anchors": [
       "Sătuc",
@@ -2173,8 +2173,8 @@
     "route": "042"
   },
   "Unguriu 1": {
-    "lat": 45.28107798778804,
-    "lon": 26.634128135866327,
+    "lat": 45.281077987760966,
+    "lon": 26.634128136042058,
     "source": "osrm_interpolated",
     "anchors": [
       "Sătuc",
@@ -2183,8 +2183,8 @@
     "route": "042"
   },
   "Unguriu 2": {
-    "lat": 45.279413753680466,
-    "lon": 26.616225953586493,
+    "lat": 45.27941375368544,
+    "lon": 26.616225953716224,
     "source": "osrm_interpolated",
     "anchors": [
       "Sătuc",
@@ -2193,8 +2193,8 @@
     "route": "042"
   },
   "Măgura 1": {
-    "lat": 45.27952913972812,
-    "lon": 26.60012982973665,
+    "lat": 45.279529139708195,
+    "lon": 26.600129829822027,
     "source": "osrm_interpolated",
     "anchors": [
       "Sătuc",
@@ -2203,8 +2203,8 @@
     "route": "042"
   },
   "Gura Ulmet": {
-    "lat": 45.35625906098259,
-    "lon": 26.471147834043645,
+    "lat": 45.356183038808176,
+    "lon": 26.47108884719443,
     "source": "osrm_interpolated",
     "anchors": [
       "Bălăneşti",
@@ -2213,8 +2213,8 @@
     "route": "042"
   },
   "Bozioru 2": {
-    "lat": 45.38669017979869,
-    "lon": 26.497256127194316,
+    "lat": 45.38669017972799,
+    "lon": 26.497256127155456,
     "source": "osrm_interpolated",
     "anchors": [
       "Bozioru 1",
@@ -2223,8 +2223,8 @@
     "route": "043"
   },
   "Valea Fântânii": {
-    "lat": 45.39966973801373,
-    "lon": 26.512013428141493,
+    "lat": 45.39966973800771,
+    "lon": 26.512013428089546,
     "source": "osrm_interpolated",
     "anchors": [
       "Bozioru 1",
@@ -2233,8 +2233,8 @@
     "route": "043"
   },
   "Brăeşti": {
-    "lat": 45.43258375679619,
-    "lon": 26.506513470565483,
+    "lat": 45.43257273379346,
+    "lon": 26.506526884801612,
     "source": "osrm_interpolated",
     "anchors": [
       "Valea Fântânii",
@@ -2333,8 +2333,8 @@
     "route": "045"
   },
   "Lunca Priporului - Școală": {
-    "lat": 45.438003429698966,
-    "lon": 26.307460868557907,
+    "lat": 45.438009737412074,
+    "lon": 26.307459447761143,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2343,8 +2343,8 @@
     "route": "046"
   },
   "Prund Arselele - Jetu": {
-    "lat": 45.44125930928351,
-    "lon": 26.304380529259262,
+    "lat": 45.441263931601945,
+    "lon": 26.30437411149482,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2353,8 +2353,8 @@
     "route": "046"
   },
   "Podu Negru": {
-    "lat": 45.44340508101394,
-    "lon": 26.30531921888769,
+    "lat": 45.44340530909447,
+    "lon": 26.30532850632709,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2363,8 +2363,8 @@
     "route": "046"
   },
   "Bîsca Roziliei Guţoi": {
-    "lat": 45.44661560969676,
-    "lon": 26.317595825137378,
+    "lat": 45.44661364792673,
+    "lon": 26.317601842029596,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2373,8 +2373,8 @@
     "route": "046"
   },
   "Bîsca Roziliei Școală": {
-    "lat": 45.45054061323809,
-    "lon": 26.328334059858566,
+    "lat": 45.45054107502957,
+    "lon": 26.328335725106626,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2383,8 +2383,8 @@
     "route": "046"
   },
   "Bîsca Roziliei Piață": {
-    "lat": 45.45520876544055,
-    "lon": 26.3406591319169,
+    "lat": 45.455209165194745,
+    "lon": 26.340660941656825,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2393,8 +2393,8 @@
     "route": "046"
   },
   "Bîsca Roziliei Pod Vineţişu": {
-    "lat": 45.456100912570385,
-    "lon": 26.34847068551211,
+    "lat": 45.45610109297689,
+    "lon": 26.34847271007395,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2403,8 +2403,8 @@
     "route": "046"
   },
   "Vascu": {
-    "lat": 45.45701162403858,
-    "lon": 26.36800415323362,
+    "lat": 45.45701168480494,
+    "lon": 26.368003805208083,
     "source": "osrm_interpolated",
     "anchors": [
       "Nehoiașu Gara",
@@ -2573,8 +2573,8 @@
     "route": "049"
   },
   "Sibiciu de Sus Cămin": {
-    "lat": 45.34276041065287,
-    "lon": 26.360867086310186,
+    "lat": 45.34276090419164,
+    "lon": 26.360867637237185,
     "source": "osrm_interpolated",
     "anchors": [
       "Sibiciu de Sus",
@@ -2593,8 +2593,8 @@
     "route": "056"
   },
   "Lanuri": {
-    "lat": 45.272949785815804,
-    "lon": 27.088838107201422,
+    "lat": 45.27294862980661,
+    "lon": 27.088837440273043,
     "source": "osrm_interpolated",
     "anchors": [
       "Ziduri",
